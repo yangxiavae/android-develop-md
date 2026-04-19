@@ -22,6 +22,16 @@ For a new agent or newcomer:
 4. relevant cards in `facts/` and `rules/`
 5. related entries in `retros/` and `decisions/`
 
+## Retrieval Priority
+
+When an agent is gathering context, use this order:
+
+1. `docs/kb/` for truth about the project or the Android baseline
+2. `templates/` for required output structure
+3. `examples/` for reference quality only
+
+Examples must never override facts.
+
 ## Baseline vs Project-Specific
 
 This repository currently ships with Android baseline cards so the system is usable before one concrete app is documented.

@@ -6,11 +6,11 @@ fact
 
 ## Scope
 
-project
+cross-project
 
 ## Statement
 
-The `:app` module is expected to remain the application entry point and integration shell until a more detailed module map is documented.
+In app-based Android projects, the `:app` module usually acts as the application entry point and integration shell until a project-specific module map says otherwise.
 
 ## Why It Matters
 
@@ -24,7 +24,7 @@ Agents need one stable anchor for startup flow, manifest ownership, and app-leve
 
 ## Source
 
-Project bootstrap assumption, pending concrete module inventory
+Android baseline default for reusable project setup, pending concrete module inventory
 
 ## Related
 

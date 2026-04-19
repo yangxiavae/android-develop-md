@@ -42,8 +42,12 @@ Use `templates/feature-plan-template.md`.
 Required sections:
 
 - user outcome
+- scope
 - impacted modules
-- implementation approach
+- UI and navigation impact
+- state plan
+- data plan
+- variant and release impact
 - risks
 - test checklist
 - write-back candidates
